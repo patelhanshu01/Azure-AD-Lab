@@ -130,7 +130,7 @@ Enterprise identity and access management simulation using **Microsoft Entra ID*
 
 ## 🔗 Related Projects
 
-- [osTicket Helpdesk Lab](https://github.com/[yourusername]/osticket-helpdesk-lab) — ITSM ticketing system with SLA plans, departments, and ticket workflows
+- [osTicket Helpdesk Lab](https://github.com/patelhanshu01/osticket-helpdesk-lab) — ITSM ticketing system with SLA plans, departments, and ticket workflows
 
 ---
 
